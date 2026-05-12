@@ -1,0 +1,9 @@
+name,email,phone,group
+Alice Johnson,alice@example.com,555-0101,Newsletter
+Bob Smith,bob@example.com,555-0102,Newsletter
+Carol White,carol@example.com,555-0103,Promotions
+David Brown,david@example.com,,General
+Emma Davis,emma@example.com,555-0105,Promotions
+Frank Miller,frank@example.com,,Newsletter
+Grace Wilson,grace@example.com,555-0107,General
+Henry Moore,henry@example.com,555-0108,Promotions
